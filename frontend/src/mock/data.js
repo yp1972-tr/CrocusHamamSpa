@@ -1,0 +1,177 @@
+// Mock data for Crocus Hamam Spa
+
+export const businessInfo = {
+  name: "Crocus Hamam Spa",
+  logo: "https://customer-assets.emergentagent.com/job_relax-retreat-1/artifacts/ac1dvnuk_crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel-4el-hamam-galeri-logo.png",
+  email: "randevu@crocusspa.com",
+  address: "Bostancı Mah. Bağdat Cad. Ata Apt. No:524/B 34744 Kadıköy/İstanbul",
+  addressShort: "Bostancı Marmaray durağı karşısı",
+  phones: [
+    "+90 533 023 83 00",
+    "+90 530 095 73 03",
+    "+90 545 499 79 15"
+  ],
+  hours: "Pazartesi hariç her gün 11:00 - 22:00",
+  parking: "Araçla gelenler çevredeki otoparklardan yararlanabilir."
+};
+
+export const packages = [
+  {
+    id: 1,
+    name: "HAMAM PAKETİ",
+    price: "1000 ₺",
+    features: [
+      "Hamam - Sauna - Buhar Odası",
+      "30 Dakika Kese & Köpük Masajı"
+    ],
+    description: "Geleneksel Türk hamamı deneyimi. Kese ve köpük masajı ile vücudunuzdaki ölü derileri temizleyerek cildinizin yenilenmesini sağlar.",
+    popular: false
+  },
+  {
+    id: 2,
+    name: "KLASİK MASAJ",
+    price: "1500 ₺",
+    features: [
+      "Hamam - Sauna - Buhar Banyosu",
+      "40 Dakika Klasik İsveç Masajı"
+    ],
+    description: "İsveç masajı tekniği ile kaslarınızın gevşemesini ve kan dolaşımınızın düzenlenmesini sağlar. Stres ve gerginliği azaltır.",
+    popular: false
+  },
+  {
+    id: 3,
+    name: "ELİT PAKET",
+    price: "2000 ₺",
+    features: [
+      "Hamam - Sauna - Buhar Banyosu",
+      "Kese & Köpük Masajı",
+      "40 Dakika Klasik İsveç Masajı"
+    ],
+    description: "Hamam ritüeli ve profesyonel masajın birleşimi. Hem cilt yenilemesi hem de derin kas gevşemesi sağlar.",
+    popular: true
+  },
+  {
+    id: 4,
+    name: "MIX PAKET",
+    price: "2500 ₺",
+    features: [
+      "Hamam - Sauna - Buhar Banyosu",
+      "Kese & Köpük Masajı",
+      "60 Dakika Profesyonel Masaj"
+    ],
+    description: "Farklı masaj tekniklerinin birleşimi ile tam bir rahatlama deneyimi. Uzun süreli profesyonel masaj ile derin huzur.",
+    popular: false
+  },
+  {
+    id: 5,
+    name: "SULTAN MASAJ",
+    price: "4000 ₺",
+    features: [
+      "Hamam - Sauna - Buhar Banyosu",
+      "Kese & Köpük Masajı",
+      "60 Dakika 4 El Profesyonel Masaj"
+    ],
+    description: "En lüks hizmetimiz. İki masöz tarafından senkronize uygulanan 4 el masajı ile eşsiz bir rahatlama deneyimi yaşayın.",
+    popular: false
+  }
+];
+
+export const whyChooseUs = [
+  {
+    id: 1,
+    title: "Hijyen & Temizlik",
+    description: "En yüksek hijyen standartlarında hizmet sunuyoruz. Her müşteri sonrası ekipman ve alanlarımız detaylı dezenfekte ediliyor.",
+    icon: "Sparkles"
+  },
+  {
+    id: 2,
+    title: "Aileye Uygun",
+    description: "Kadınlar ve erkekler için ayrı randevu saatleri. Aile dostluk ve mahremiyete önem veriyoruz. Profesyonel ve etik hizmet anlayışı.",
+    icon: "Users"
+  },
+  {
+    id: 3,
+    title: "Profesyonel Hizmet",
+    description: "Alanında uzman, sertifikalı terapistler tarafından uygulanan masaj ve bakım hizmetleri. Yıllara dayanan tecrübe.",
+    icon: "Award"
+  },
+  {
+    id: 4,
+    title: "Merkezi Konum",
+    description: "Bostancı Marmaray durağı karşısında, ulaşımı çok kolay konumumuzda hizmetinizdeyiz. Kadıköy'ün merkezinde.",
+    icon: "MapPin"
+  }
+];
+
+export const services = [
+  {
+    id: 1,
+    title: "Geleneksel Türk Hamamı",
+    description: "Yüzyıllardır süregelen Türk hamam kültürü, vücut ve ruhunuzu arındırır. Sıcak taş üzerinde kese ve köpük uygulaması ile cildiniz yenilenir, toksinler atılır ve kan dolaşımınız düzenlenir.",
+    benefits: [
+      "Ölü deri temizliği ve cilt yenilenmesi",
+      "Kan dolaşımının düzenlenmesi",
+      "Toksin atılımının hızlanması",
+      "Derin rahatlama ve stres azaltma",
+      "Gözeneklerin açılması ve temizlenmesi"
+    ]
+  },
+  {
+    id: 2,
+    title: "Klasik İsveç Masajı",
+    description: "Dünyaca ünlü İsveç masajı tekniği, kaslarınızdaki gerginliği çözer, kan dolaşımını düzenler ve bedeninizi rahatlatır. Orta basınçlı bu masaj türü hem rahatlık hem de terapi sağlar.",
+    benefits: [
+      "Kas gerginliklerinin çözülmesi",
+      "Kan ve lenf dolaşımının iyileştirilmesi",
+      "Stres ve anksiyetenin azaltılması",
+      "Uyku kalitesinin artırılması",
+      "Genel vücut rahatlığı"
+    ]
+  },
+  {
+    id: 3,
+    title: "Profesyonel Masaj",
+    description: "Farklı masaj tekniklerinin birleşimi ile size özel hazırlanan profesyonel masaj. Derin doku masajı, aromaterapi ve refleksoloji unsurları bir araya getirilerek optimal sonuç elde edilir.",
+    benefits: [
+      "Derin kas rahatlması",
+      "Kronik ağrıların azaltılması",
+      "Enerji seviyesinin artırılması",
+      "Vücut farkındalığının geliştirilmesi",
+      "Fiziksel ve zihinsel dengenin sağlanması"
+    ]
+  },
+  {
+    id: 4,
+    title: "4 El Sultan Masajı",
+    description: "En lüks masaj deneyimimiz. İki profesyonel terapist tarafından mükemmel senkronizasyonla uygulanan 4 el masajı, bedeninize ve zihninize eşsiz bir huzur ve denge getirir. Osmanlı saraylarının efsanevi masaj geleneği.",
+    benefits: [
+      "Eşsiz rahatlama deneyimi",
+      "Derin meditasyon seviyesinde rahatlama",
+      "Tüm vücutta eşzamanlı rahatlama",
+      "Özel ve lüks bir deneyim",
+      "Maksimum stres giderme"
+    ]
+  },
+  {
+    id: 5,
+    title: "Sauna & Buhar Odası",
+    description: "Finlandiya saunası ve Türk buhar odası ile toksinlerinizi atın, bağışıklık sisteminizi güçlendirin. Her paketimizde yer alan bu hizmet, masaj öncesi vücudunuzu hazırlar.",
+    benefits: [
+      "Toksin atılımı ve detoks",
+      "Bağışıklık sisteminin güçlenmesi",
+      "Solunum yollarının temizlenmesi",
+      "Cildin derinlemesine temizlenmesi",
+      "Kasların ısınması ve gevşemesi"
+    ]
+  }
+];
+
+export const gallery = [
+  "https://customer-assets.emergentagent.com/job_relax-retreat-1/artifacts/3no4c89j_crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel-4el-hamam-galeri-01.png"
+  // Diğer 39 resim kullanıcı tarafından yüklenecek
+];
+
+export const heroVideos = [
+  "https://customer-assets.emergentagent.com/job_relax-retreat-1/artifacts/is169935_crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel-4el-hamam-SV-01.mp4"
+  // Diğer 9 video kullanıcı tarafından yüklenecek
+];
