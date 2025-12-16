@@ -7,6 +7,16 @@ const VideoHero = () => {
   const [currentVideoIndex, setCurrentVideoIndex] = useState(0);
   const videoRefs = useRef([]);
 
+  useEffect(() => {
+    // Aktif videoyu oynat
+    const currentVideo = videoRefs.current[currentVideoIndex];
+    if (currentVideo) {
+      currentVideo.play().catch((error) => {
+        console.log('Video autoplay engellendi:', error);
+      });
+    }
+  }, [currentVideoIndex]);
+
   const handleVideoEnd = () => {
     // Video bittiğinde bir sonraki videoya geç
     setCurrentVideoIndex((prev) => (prev + 1) % heroVideos.length);
