@@ -1,6 +1,5 @@
 import React from 'react';
 import { Check, Star } from 'lucide-react';
-import ContactButtons from './ContactButtons';
 
 const PackageCard = ({ pkg, index }) => {
   return (
@@ -42,13 +41,6 @@ const PackageCard = ({ pkg, index }) => {
             </li>
           ))}
         </ul>
-
-        {/* CTA Button */}
-        <div className="pt-4">
-          <div className="flex justify-center">
-            <ContactButtons />
-          </div>
-        </div>
       </div>
     </div>
   );
