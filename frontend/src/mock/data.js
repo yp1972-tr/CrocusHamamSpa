@@ -134,6 +134,7 @@ export const services = [
     id: 3,
     title: "Profesyonel Masaj",
     description: "Farklı masaj tekniklerinin birleşimi ile size özel hazırlanan profesyonel masaj. Derin doku masajı, aromaterapi ve refleksoloji unsurları bir araya getirilerek optimal sonuç elde edilir.",
+    videoUrl: "https://customer-assets.emergentagent.com/job_relax-retreat-1/artifacts/nwnrwpw8_crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel_Hi_3.mp4",
     benefits: [
       "Derin kas rahatlması",
       "Kronik ağrıların azaltılması",
