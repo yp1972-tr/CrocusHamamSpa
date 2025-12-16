@@ -58,11 +58,21 @@ const Services = () => {
                   </div>
                 </div>
 
-                {/* Image Placeholder */}
+                {/* Video Thumbnail */}
                 <div className={`${index % 2 === 1 ? 'lg:order-1' : ''}`}>
-                  <div className="glass rounded-2xl overflow-hidden aspect-video card-hover">
-                    <div className="w-full h-full bg-gradient-to-br from-[var(--dark-secondary)] to-[var(--dark-card)] flex items-center justify-center">
-                      <span className="text-[var(--gold)] text-6xl opacity-20">{service.id}</span>
+                  <div 
+                    className="glass rounded-2xl overflow-hidden aspect-video card-hover cursor-pointer relative group"
+                    onClick={() => setSelectedVideo(service.videoUrl)}
+                  >
+                    <video
+                      src={service.videoUrl}
+                      className="w-full h-full object-cover"
+                      muted
+                    />
+                    <div className="absolute inset-0 bg-black/40 flex items-center justify-center group-hover:bg-black/30 transition-all duration-300">
+                      <div className="w-20 h-20 rounded-full bg-[var(--gold)] flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                        <Play size={32} className="text-black ml-1" fill="currentColor" />
+                      </div>
                     </div>
                   </div>
                 </div>
