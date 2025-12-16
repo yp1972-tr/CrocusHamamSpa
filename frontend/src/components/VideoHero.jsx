@@ -39,8 +39,8 @@ const VideoHero = () => {
         />
       ))}
 
-      {/* Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/70 z-[1]" />
+      {/* Overlay - %25 daha açık */}
+      <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/25 to-black/45 z-[1]" />
 
       {/* Content */}
       <div className="relative z-10 h-full flex items-center justify-center">
