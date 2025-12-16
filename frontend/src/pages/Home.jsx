@@ -104,20 +104,7 @@ const Home = () => {
               Size özel bir deneyim sunmak için hazırız. Hemen randevu alın ve kendinize bir mola verin.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
-              <a
-                href="tel:+905330238300"
-                className="px-8 py-4 bg-[var(--gold)] text-black font-bold rounded-lg hover:bg-[var(--gold-light)] transition-all duration-300 shadow-lg"
-              >
-                Hemen Arayın
-              </a>
-              <a
-                href="https://wa.me/905330238300"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-8 py-4 bg-[#25D366] text-white font-bold rounded-lg hover:bg-[#20BA5A] transition-all duration-300 shadow-lg"
-              >
-                WhatsApp ile Randevu
-              </a>
+              <ContactButtons />
             </div>
           </div>
         </div>
