@@ -121,6 +121,7 @@ export const services = [
     id: 2,
     title: "Klasik İsveç Masajı",
     description: "Dünyaca ünlü İsveç masajı tekniği, kaslarınızdaki gerginliği çözer, kan dolaşımını düzenler ve bedeninizi rahatlatır. Orta basınçlı bu masaj türü hem rahatlık hem de terapi sağlar.",
+    videoUrl: "https://customer-assets.emergentagent.com/job_relax-retreat-1/artifacts/ta0rtbj9_crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel_Hi_2.mp4",
     benefits: [
       "Kas gerginliklerinin çözülmesi",
       "Kan ve lenf dolaşımının iyileştirilmesi",
