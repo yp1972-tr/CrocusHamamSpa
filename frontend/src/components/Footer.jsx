@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { MapPin, Mail, Clock, Phone } from 'lucide-react';
+import { MapPin, Mail, Clock, Phone, MessageCircle } from 'lucide-react';
 import { businessInfo } from '../mock/data';
 
 const Footer = () => {
