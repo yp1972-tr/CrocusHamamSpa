@@ -80,7 +80,7 @@ const Header = () => {
 
         {/* Mobile Navigation */}
         {isMobileMenuOpen && (
-          <nav className="lg:hidden mt-4 pb-4 space-y-2 animate-in slide-in-from-top">
+          <nav className="lg:hidden mt-4 pb-4 space-y-2 animate-in slide-in-from-top bg-[var(--dark-bg)] rounded-lg p-4">
             {navLinks.map((link) => (
               <Link
                 key={link.path}
