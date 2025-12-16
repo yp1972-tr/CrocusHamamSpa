@@ -25,11 +25,12 @@ const VideoHero = () => {
       {heroVideos.map((video, index) => (
         <video
           key={index}
+          ref={(el) => (videoRefs.current[index] = el)}
           src={video}
-          autoPlay
-          loop
+          autoPlay={index === currentVideoIndex}
           muted
           playsInline
+          onEnded={handleVideoEnd}
           className={`absolute top-0 left-0 w-full h-full object-cover transition-opacity duration-1000 ${
             index === currentVideoIndex ? 'opacity-100' : 'opacity-0'
           }`}
