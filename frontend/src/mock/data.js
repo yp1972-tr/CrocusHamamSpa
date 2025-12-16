@@ -108,6 +108,7 @@ export const services = [
     id: 1,
     title: "Geleneksel Türk Hamamı",
     description: "Yüzyıllardır süregelen Türk hamam kültürü, vücut ve ruhunuzu arındırır. Sıcak taş üzerinde kese ve köpük uygulaması ile cildiniz yenilenir, toksinler atılır ve kan dolaşımınız düzenlenir.",
+    videoUrl: "https://customer-assets.emergentagent.com/job_relax-retreat-1/artifacts/ihpd3qse_crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel_Hi_1.mp4",
     benefits: [
       "Ölü deri temizliği ve cilt yenilenmesi",
       "Kan dolaşımının düzenlenmesi",
