@@ -15,7 +15,7 @@ const ContactButtons = () => {
   };
 
   return (
-    <div className="flex items-center space-x-3">
+    <div className="flex items-center justify-center space-x-3">
       {/* Phone Dropdown */}
       <div className="relative">
         <button
@@ -31,7 +31,7 @@ const ContactButtons = () => {
         </button>
 
         {isPhoneOpen && (
-          <div className="absolute top-full mt-2 right-0 glass rounded-lg shadow-2xl overflow-hidden min-w-[250px] animate-in slide-in-from-top-2">
+          <div className="absolute top-full mt-2 left-1/2 -translate-x-1/2 md:left-auto md:right-0 md:translate-x-0 glass rounded-lg shadow-2xl overflow-hidden min-w-[250px] animate-in slide-in-from-top-2 z-50">
             {businessInfo.phones.map((phone, index) => (
               <a
                 key={index}
@@ -62,7 +62,7 @@ const ContactButtons = () => {
         </button>
 
         {isWhatsAppOpen && (
-          <div className="absolute top-full mt-2 right-0 glass rounded-lg shadow-2xl overflow-hidden min-w-[250px] animate-in slide-in-from-top-2">
+          <div className="absolute top-full mt-2 left-1/2 -translate-x-1/2 md:left-auto md:right-0 md:translate-x-0 glass rounded-lg shadow-2xl overflow-hidden min-w-[250px] animate-in slide-in-from-top-2 z-50">
             {businessInfo.phones.map((phone, index) => (
               <a
                 key={index}
