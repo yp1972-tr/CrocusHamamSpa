@@ -147,6 +147,7 @@ export const services = [
     id: 4,
     title: "4 El Sultan Masajı",
     description: "En lüks masaj deneyimimiz. İki profesyonel terapist tarafından mükemmel senkronizasyonla uygulanan 4 el masajı, bedeninize ve zihninize eşsiz bir huzur ve denge getirir. Osmanlı saraylarının efsanevi masaj geleneği.",
+    videoUrl: "https://customer-assets.emergentagent.com/job_relax-retreat-1/artifacts/z26etwyu_crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel_Hi_4.mp4",
     benefits: [
       "Eşsiz rahatlama deneyimi",
       "Derin meditasyon seviyesinde rahatlama",
