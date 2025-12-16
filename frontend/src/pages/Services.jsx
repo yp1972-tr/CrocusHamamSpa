@@ -33,11 +33,6 @@ const Services = () => {
               >
                 {/* Content */}
                 <div className={`space-y-6 ${index % 2 === 1 ? 'lg:order-2' : ''}`}>
-                  <div className="inline-block px-4 py-1 bg-[var(--gold)]/10 rounded-full">
-                    <span className="text-[var(--gold)] text-sm font-semibold">
-                      Hizmet {String(index + 1).padStart(2, '0')}
-                    </span>
-                  </div>
                   <h2 className="text-3xl md:text-4xl font-bold font-['Playfair_Display'] text-[var(--gold)]">
                     {service.title}
                   </h2>
