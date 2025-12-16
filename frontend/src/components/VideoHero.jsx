@@ -66,7 +66,7 @@ const VideoHero = () => {
             </p>
 
             <p className="text-base md:text-lg text-[var(--gold-light)] font-medium">
-              Bostancı Marmaray Karşısı, Kadıköy / İstanbul
+              Bostancı Marmaray Durağı Karşısı, Bostancı / Kadıköy / İstanbul
             </p>
 
             {/* CTA Buttons */}
