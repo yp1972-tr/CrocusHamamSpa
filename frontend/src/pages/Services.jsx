@@ -1,9 +1,11 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { services } from '../mock/data';
-import { Check } from 'lucide-react';
+import { Check, Play, X } from 'lucide-react';
 import ContactButtons from '../components/ContactButtons';
 
 const Services = () => {
+  const [selectedVideo, setSelectedVideo] = useState(null);
+
   return (
     <div className="min-h-screen pt-24 pb-16">
       {/* Hero Section */}
