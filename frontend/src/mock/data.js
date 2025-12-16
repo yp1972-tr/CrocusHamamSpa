@@ -160,6 +160,7 @@ export const services = [
     id: 5,
     title: "Sauna & Buhar Odası",
     description: "Finlandiya saunası ve Türk buhar odası ile toksinlerinizi atın, bağışıklık sisteminizi güçlendirin. Her paketimizde yer alan bu hizmet, masaj öncesi vücudunuzu hazırlar.",
+    videoUrl: "https://customer-assets.emergentagent.com/job_relax-retreat-1/artifacts/183uhmpl_crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel_Hi_5.mp4",
     benefits: [
       "Toksin atılımı ve detoks",
       "Bağışıklık sisteminin güçlenmesi",
