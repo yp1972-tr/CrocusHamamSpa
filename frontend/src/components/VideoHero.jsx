@@ -7,10 +7,10 @@ const VideoHero = () => {
   const [currentVideoIndex, setCurrentVideoIndex] = useState(0);
 
   useEffect(() => {
-    // Video slider - her 8 saniyede bir video değişir
+    // Video slider - her 10 saniyede bir video değişir
     const interval = setInterval(() => {
       setCurrentVideoIndex((prev) => (prev + 1) % heroVideos.length);
-    }, 8000);
+    }, 10000);
 
     return () => clearInterval(interval);
   }, []);
