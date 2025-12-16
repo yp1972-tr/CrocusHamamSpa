@@ -59,7 +59,27 @@ const Footer = () => {
               </li>
               <li className="flex items-start space-x-3">
                 <Phone size={18} className="text-[var(--gold)] mt-1 flex-shrink-0" />
-                <span className="text-gray-400 text-sm">{businessInfo.phones[0]}</span>
+                <div className="space-y-2">
+                  {businessInfo.phones.map((phone, index) => (
+                    <div key={index} className="flex items-center space-x-3">
+                      <a
+                        href={`tel:${phone.replace(/\s/g, '')}`}
+                        className="text-gray-400 hover:text-[var(--gold)] transition-colors duration-300 text-sm"
+                      >
+                        {phone}
+                      </a>
+                      <a
+                        href={`https://wa.me/${phone.replace(/\s/g, '').replace(/\+/g, '')}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-[#25D366] hover:text-[#20BA5A] transition-colors duration-300"
+                        title="WhatsApp"
+                      >
+                        <MessageCircle size={16} />
+                      </a>
+                    </div>
+                  ))}
+                </div>
               </li>
               <li className="flex items-start space-x-3">
                 <Mail size={18} className="text-[var(--gold)] mt-1 flex-shrink-0" />
