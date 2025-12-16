@@ -172,6 +172,14 @@ export const gallery = [
 ];
 
 export const heroVideos = [
-  "https://customer-assets.emergentagent.com/job_relax-retreat-1/artifacts/is169935_crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel-4el-hamam-SV-01.mp4"
-  // Diğer 9 video kullanıcı tarafından yüklenecek
+  "https://customer-assets.emergentagent.com/job_relax-retreat-1/artifacts/is169935_crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel-4el-hamam-SV-01.mp4",
+  "/videos/slider/crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel-4el-hamam-SV-02.mp4",
+  "/videos/slider/crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel-4el-hamam-SV-03.mp4",
+  "/videos/slider/crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel-4el-hamam-SV-04.mp4",
+  "/videos/slider/crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel-4el-hamam-SV-05.mp4",
+  "/videos/slider/crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel-4el-hamam-SV-06.mp4",
+  "/videos/slider/crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel-4el-hamam-SV-07.mp4",
+  "/videos/slider/crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel-4el-hamam-SV-08.mp4",
+  "/videos/slider/crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel-4el-hamam-SV-09.mp4",
+  "/videos/slider/crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel-4el-hamam-SV-10.mp4"
 ];
