@@ -2,6 +2,7 @@ import React from 'react';
 import VideoHero from '../components/VideoHero';
 import { whyChooseUs, packages } from '../mock/data';
 import PackageCard from '../components/PackageCard';
+import ContactButtons from '../components/ContactButtons';
 import { Sparkles, Users, Award, MapPin } from 'lucide-react';
 
 const iconMap = {
