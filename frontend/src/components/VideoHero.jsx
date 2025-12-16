@@ -1,19 +1,16 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { heroVideos, businessInfo } from '../mock/data';
 import ContactButtons from './ContactButtons';
 import { ChevronDown } from 'lucide-react';
 
 const VideoHero = () => {
   const [currentVideoIndex, setCurrentVideoIndex] = useState(0);
+  const videoRefs = useRef([]);
 
-  useEffect(() => {
-    // Video slider - her 10 saniyede bir video değişir
-    const interval = setInterval(() => {
-      setCurrentVideoIndex((prev) => (prev + 1) % heroVideos.length);
-    }, 10000);
-
-    return () => clearInterval(interval);
-  }, []);
+  const handleVideoEnd = () => {
+    // Video bittiğinde bir sonraki videoya geç
+    setCurrentVideoIndex((prev) => (prev + 1) % heroVideos.length);
+  };
 
   const scrollToContent = () => {
     window.scrollTo({
