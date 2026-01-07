@@ -19,10 +19,10 @@ export const packages = [
   {
     id: 1,
     name: "HAMAM PAKETİ",
-    price: "1000 ₺",
+    price: "1400 ₺",
     features: [
       "Hamam - Sauna - Buhar Odası",
-      "30 Dakika Kese & Köpük Masajı"
+      "20 Dakika Kese & Köpük Masajı"
     ],
     description: "Geleneksel Türk hamamı deneyimi. Kese ve köpük masajı ile vücudunuzdaki ölü derileri temizleyerek cildinizin yenilenmesini sağlar.",
     popular: false
@@ -30,10 +30,10 @@ export const packages = [
   {
     id: 2,
     name: "KLASİK MASAJ",
-    price: "1500 ₺",
+    price: "2000 ₺",
     features: [
       "Hamam - Sauna - Buhar Banyosu",
-      "40 Dakika Klasik İsveç Masajı"
+      "30 Dakika Klasik İsveç Masajı"
     ],
     description: "İsveç masajı tekniği ile kaslarınızın gevşemesini ve kan dolaşımınızın düzenlenmesini sağlar. Stres ve gerginliği azaltır.",
     popular: false
@@ -41,11 +41,11 @@ export const packages = [
   {
     id: 3,
     name: "ELİT PAKET",
-    price: "2000 ₺",
+    price: "2500 ₺",
     features: [
       "Hamam - Sauna - Buhar Banyosu",
       "Kese & Köpük Masajı",
-      "40 Dakika Klasik İsveç Masajı"
+      "30 Dakika Klasik İsveç Masajı"
     ],
     description: "Hamam ritüeli ve profesyonel masajın birleşimi. Hem cilt yenilemesi hem de derin kas gevşemesi sağlar.",
     popular: true
@@ -53,7 +53,7 @@ export const packages = [
   {
     id: 4,
     name: "MIX PAKET",
-    price: "2500 ₺",
+    price: "3000 ₺",
     features: [
       "Hamam - Sauna - Buhar Banyosu",
       "Kese & Köpük Masajı",
@@ -65,7 +65,7 @@ export const packages = [
   {
     id: 5,
     name: "SULTAN MASAJ",
-    price: "4000 ₺",
+    price: "5000 ₺",
     features: [
       "Hamam - Sauna - Buhar Banyosu",
       "Kese & Köpük Masajı",
