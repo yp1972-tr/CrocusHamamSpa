@@ -69,7 +69,7 @@ export const packages = [
     features: [
       "Hamam - Sauna - Buhar Banyosu",
       "Kese & Köpük Masajı",
-      "60 Dakika 4 El Profesyonel Masaj"
+      "50 Dakika 4 El Profesyonel Masaj"
     ],
     description: "En lüks hizmetimiz. İki masöz tarafından senkronize uygulanan 4 el masajı ile eşsiz bir rahatlama deneyimi yaşayın.",
     popular: false
