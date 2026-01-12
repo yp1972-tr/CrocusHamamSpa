@@ -57,7 +57,7 @@ export const packages = [
     features: [
       "Hamam - Sauna - Buhar Banyosu",
       "Kese & Köpük Masajı",
-      "60 Dakika Profesyonel Masaj"
+      "50 Dakika Profesyonel Masaj"
     ],
     description: "Farklı masaj tekniklerinin birleşimi ile tam bir rahatlama deneyimi. Uzun süreli profesyonel masaj ile derin huzur.",
     popular: false
