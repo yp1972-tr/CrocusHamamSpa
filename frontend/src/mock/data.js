@@ -33,7 +33,7 @@ export const packages = [
     price: "2000 ₺",
     features: [
       "Hamam - Sauna - Buhar Banyosu",
-      "30 Dakika Klasik İsveç Masajı"
+      "40 Dakika Klasik İsveç Masajı"
     ],
     description: "İsveç masajı tekniği ile kaslarınızın gevşemesini ve kan dolaşımınızın düzenlenmesini sağlar. Stres ve gerginliği azaltır.",
     popular: false
