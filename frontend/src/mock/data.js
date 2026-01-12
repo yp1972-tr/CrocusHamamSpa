@@ -47,7 +47,7 @@ export const packages = [
       "Kese & Köpük Masajı",
       "40 Dakika Klasik İsveç Masajı"
     ],
-    description: "Hamam ritüeli ve profesyonel masajın birleşimi. Hem cilt yenilemesi hem de derin kas gevşemesi sağlar.",
+    description: "Hamam ritüeli ve klasik isveç masajının birleşimi. Hem cilt yenilemesi hem de derin kas gevşemesi sağlar.",
     popular: true
   },
   {
