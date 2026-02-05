@@ -232,14 +232,14 @@ const Contact = () => {
         <div className="container mx-auto px-4">
           <div className="glass rounded-2xl overflow-hidden">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3012.346!2d29.0897!3d40.9629!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDU3JzQ2LjQiTiAyOcKwMDUnMjIuOSJF!5e0!3m2!1str!2str!4v1234567890"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d506.47705655894875!2d29.093919369330673!3d40.95392222077594!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cac6fd4f588027%3A0x4e65bbd3facaf374!2sBostanc%C4%B1%20Hamam%20Spa!5e0!3m2!1str!2str!4v1707731234567!5m2!1str!2str"
               width="100%"
               height="450"
               style={{ border: 0 }}
               allowFullScreen=""
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Crocus Hamam Spa Konum"
+              title="Crocus Hamam Spa Konum - Bostancı Marmaray Durağı Karşısı"
             />
           </div>
         </div>
