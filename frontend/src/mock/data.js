@@ -7,7 +7,6 @@ export const businessInfo = {
   address: "Bostancı Mah. Bağdat Cad. Ata Apt. No:524/B 34744 Kadıköy/İstanbul",
   addressShort: "Bostancı Marmaray durağı karşısı",
   phones: [
-    "+90 533 023 83 00",
     "+90 530 095 73 03",
     "+90 545 499 79 15"
   ],
