@@ -18,7 +18,7 @@ export const packages = [
   {
     id: 1,
     name: "HAMAM PAKETİ",
-    price: "1400 ₺",
+    price: "",
     features: [
       "Hamam - Sauna - Buhar Odası",
       "20 Dakika Kese & Köpük Masajı"
@@ -29,7 +29,7 @@ export const packages = [
   {
     id: 2,
     name: "KLASİK MASAJ",
-    price: "2000 ₺",
+    price: "",
     features: [
       "Hamam - Sauna - Buhar Banyosu",
       "40 Dakika Klasik İsveç Masajı"
@@ -40,7 +40,7 @@ export const packages = [
   {
     id: 3,
     name: "ELİT PAKET",
-    price: "2500 ₺",
+    price: "",
     features: [
       "Hamam - Sauna - Buhar Banyosu",
       "Kese & Köpük Masajı",
@@ -52,7 +52,7 @@ export const packages = [
   {
     id: 4,
     name: "MIX PAKET",
-    price: "3000 ₺",
+    price: "",
     features: [
       "Hamam - Sauna - Buhar Banyosu",
       "Kese & Köpük Masajı",
@@ -64,7 +64,7 @@ export const packages = [
   {
     id: 5,
     name: "SULTAN MASAJ",
-    price: "5000 ₺",
+    price: "",
     features: [
       "Hamam - Sauna - Buhar Banyosu",
       "Kese & Köpük Masajı",
