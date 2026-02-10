@@ -24,9 +24,6 @@ const PackageCard = ({ pkg, index }) => {
           <h3 className="text-2xl md:text-3xl font-bold font-['Playfair_Display'] text-[var(--gold)]">
             {pkg.name}
           </h3>
-          <div className="flex items-baseline space-x-2">
-            <span className="text-4xl md:text-5xl font-bold text-white">{pkg.price}</span>
-          </div>
         </div>
 
         {/* Description */}
