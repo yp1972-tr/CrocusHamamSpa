@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://crocusspa.com/sitemap.xml
+Sitemap: https://crocushamamspa.com/sitemap.xml

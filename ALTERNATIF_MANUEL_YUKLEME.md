@@ -2,7 +2,7 @@
 
 ## Yöntem: Canlı Siteden Kaynak Kodları Kullan
 
-Siteniz zaten `bostancihamami.com` adresinde canlı. Bu dosyaları direkt tarayıcınızdan indirebilir ve başka hostinge yükleyebilirsiniz!
+Siteniz zaten `crocushamamspa.com` adresinde canlı. Bu dosyaları direkt tarayıcınızdan indirebilir ve başka hostinge yükleyebilirsiniz!
 
 ---
 
@@ -10,7 +10,7 @@ Siteniz zaten `bostancihamami.com` adresinde canlı. Bu dosyaları direkt taray�
 
 ### 1. index.html İndir
 
-1. `https://bostancihamami.com` adresine gidin
+1. `https://crocushamamspa.com` adresine gidin
 2. Sağ tık → **"Sayfayı Farklı Kaydet"** (Save Page As)
 3. **"Sayfa kaynağı (HTML only)"** seçin
 4. `index.html` olarak kaydedin
@@ -67,7 +67,7 @@ Notepad ile yeni dosya oluşturun, içine yapıştırın:
 User-agent: *
 Allow: /
 
-Sitemap: https://bostancihamami.com/sitemap.xml
+Sitemap: https://crocushamamspa.com/sitemap.xml
 ```
 
 Dosyayı `robots.txt` olarak kaydedin.
@@ -81,36 +81,36 @@ Notepad ile yeni dosya oluşturun, içine yapıştırın:
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://bostancihamami.com/</loc>
+    <loc>https://crocushamamspa.com/</loc>
     <lastmod>2026-02-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
   </url>
   <url>
-    <loc>https://bostancihamami.com/hizmetler</loc>
+    <loc>https://crocushamamspa.com/hizmetler</loc>
     <lastmod>2026-02-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://bostancihamami.com/galeri</loc>
+    <loc>https://crocushamamspa.com/galeri</loc>
     <lastmod>2026-02-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://bostancihamami.com/iletisim</loc>
+    <loc>https://crocushamamspa.com/iletisim</loc>
     <lastmod>2026-02-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://bostancihamami.com/hamam</loc>
+    <loc>https://crocushamamspa.com/hamam</loc>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>
   <url>
-    <loc>https://bostancihamami.com/MaltepeMasajSalonu</loc>
+    <loc>https://crocushamamspa.com/MaltepeMasajSalonu</loc>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>
@@ -239,7 +239,7 @@ Eğer dosya adları farklıysa:
 ## 🔄 Özet
 
 ```
-1. bostancihamami.com → Sağ Tık → Sayfayı Kaydet
+1. crocushamamspa.com → Sağ Tık → Sayfayı Kaydet
    ↓
 2. F12 → Network → CSS ve JS dosyalarını indir
    ↓

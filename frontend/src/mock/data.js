@@ -3,7 +3,7 @@
 export const businessInfo = {
   name: "Crocus Hamam Spa",
   logo: "https://customer-assets.emergentagent.com/job_relax-retreat-1/artifacts/ac1dvnuk_crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel-4el-hamam-galeri-logo.png",
-  email: "randevu@crocusspa.com",
+  email: "randevu@crocushamamspa.com",
   address: "Bostancı Mah. Bağdat Cad. Ata Apt. No:524/B 34744 Kadıköy/İstanbul",
   addressShort: "Bostancı Marmaray durağı karşısı",
   phones: [

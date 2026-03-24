@@ -160,15 +160,15 @@ Eğer .htaccess dosyası görünmüyorsa veya yüklenemediyse:
 
 ## 🔍 Test Edin
 
-1. Domain adresinizi tarayıcıda açın: `https://bostancihamami.com`
+1. Domain adresinizi tarayıcıda açın: `https://crocushamamspa.com`
 2. Ana sayfanın yüklendiğini kontrol edin
 3. Menüden diğer sayfalara gidin:
    - Hizmetler
    - Galeri
    - İletişim
 4. Google Ads URL'lerini test edin:
-   - https://bostancihamami.com/MaltepeMasajSalonu
-   - https://bostancihamami.com/KadikoyHamami
+   - https://crocushamamspa.com/MaltepeMasajSalonu
+   - https://crocushamamspa.com/KadikoyHamami
 5. Telefon ve WhatsApp butonlarına tıklayın
 6. Mobil görünümü kontrol edin (F12 → mobil simülasyon)
 
@@ -288,7 +288,7 @@ gtag('config', 'AW-BURAYA-SIZIN-ADS-ID');
 1. **Search Console'a Site Ekleyin:**
    - https://search.google.com/search-console/ adresine gidin
    - "Add Property" → "URL prefix"
-   - `https://bostancihamami.com` girin
+   - `https://crocushamamspa.com` girin
 
 2. **HTML Tag ile Doğrulayın:**
    - Google size bir meta tag verecek:
@@ -308,7 +308,7 @@ gtag('config', 'AW-BURAYA-SIZIN-ADS-ID');
    - `sitemap.xml` yazın
    - "Submit" (Gönder)
 
-✅ Sitemap dosyanız zaten hazır: `https://bostancihamami.com/sitemap.xml`
+✅ Sitemap dosyanız zaten hazır: `https://crocushamamspa.com/sitemap.xml`
 
 ---
 
@@ -317,12 +317,12 @@ gtag('config', 'AW-BURAYA-SIZIN-ADS-ID');
 Site'nizde 28 farklı URL var. Her biri için ayrı kampanya oluşturabilirsiniz:
 
 ### Örnek Kampanya 1: Maltepe
-- **Hedef URL:** https://bostancihamami.com/MaltepeMasajSalonu
+- **Hedef URL:** https://crocushamamspa.com/MaltepeMasajSalonu
 - **Anahtar Kelimeler:** "maltepe masaj salonu", "maltepe hamam"
 - **Hedef Bölge:** Maltepe, İstanbul
 
 ### Örnek Kampanya 2: Kadıköy
-- **Hedef URL:** https://bostancihamami.com/KadikoyHamami
+- **Hedef URL:** https://crocushamamspa.com/KadikoyHamami
 - **Anahtar Kelimeler:** "kadıköy hamam", "kadıköy spa"
 - **Hedef Bölge:** Kadıköy, İstanbul
 
@@ -391,7 +391,7 @@ Her biri için ayrı kampanya = **Daha iyi hedefleme + Daha yüksek dönüşüm!
 
 Kurulumu tamamladıktan sonra kontrol edin:
 
-- [ ] Ana sayfa yükleniyor (https://bostancihamami.com)
+- [ ] Ana sayfa yükleniyor (https://crocushamamspa.com)
 - [ ] Tüm sayfalar çalışıyor (Hizmetler, Galeri, İletişim)
 - [ ] Google Ads URL'leri çalışıyor (/MaltepeMasajSalonu vb.)
 - [ ] Telefon butonları 2 numara gösteriyor
@@ -425,4 +425,4 @@ Başarılar! 🚀
 
 **Son Güncelleme:** 5 Şubat 2026
 **Hazırlayan:** Emergent AI
-**Website:** https://bostancihamami.com
+**Website:** https://crocushamamspa.com

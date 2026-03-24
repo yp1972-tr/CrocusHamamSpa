@@ -4,8 +4,8 @@
 
 Aynı Emergent deployment'ına 4 farklı domain bağlayacağız:
 
-1. ✅ **bostancihamami.com** (zaten bağlı)
-2. ⏳ **crocusspa.com** (yeni)
+1. ✅ **crocushamamspa.com** (zaten bağlı)
+2. ⏳ **crocushamamspa.com** (yeni)
 3. ⏳ **osmanlıhamamı.com** (yeni - Türkçe karakter)
 4. ⏳ **crocushamamspa.com** (yeni)
 
@@ -23,9 +23,9 @@ Her domain adres çubuğunda kendi adını gösterecek!
 
 ### Her Domain İçin Tekrarlayın
 
-**Domain 1: crocusspa.com**
+**Domain 1: crocushamamspa.com**
 1. "Add Domain" butonuna tıklayın
-2. `crocusspa.com` yazın
+2. `crocushamamspa.com` yazın
 3. "Link" veya "Add" tıklayın
 4. Emergent size DNS kayıtları gösterecek
 
@@ -66,11 +66,11 @@ TTL: 3600
 
 ## 📝 DETAYLI ADIMLAR (Her Domain İçin)
 
-### crocusspa.com İçin:
+### crocushamamspa.com İçin:
 
 1. **Hostinger'a Gidin:**
    - https://hpanel.hostinger.com/
-   - Domains → crocusspa.com → Manage
+   - Domains → crocushamamspa.com → Manage
 
 2. **DNS Kayıtlarına Gidin:**
    - "DNS / Ad Sunucuları" → "DNS Kayıtları"
@@ -109,7 +109,7 @@ TTL: 3600
 
 ### crocushamamspa.com İçin:
 
-- crocusspa.com ile aynı adımları tekrarlayın
+- crocushamamspa.com ile aynı adımları tekrarlayın
 
 ---
 
@@ -140,15 +140,15 @@ Artık tüm domainler **HTTPS** ile çalışacak! 🔐
 
 Her domain'i tarayıcıda açın:
 
-1. **https://bostancihamami.com** ✅
-2. **https://crocusspa.com** ⏳
+1. **https://crocushamamspa.com** ✅
+2. **https://crocushamamspa.com** ⏳
 3. **https://osmanlıhamamı.com** (veya https://xn--osmanlhamam-lgb.com) ⏳
 4. **https://crocushamamspa.com** ⏳
 
 **Adres çubuğunda her domain kendi adresini göstermeli!**
 
 Örnek:
-- crocusspa.com'a girdiğinizde → Adres çubuğunda `crocusspa.com` kalır
+- crocushamamspa.com'a girdiğinizde → Adres çubuğunda `crocushamamspa.com` kalır
 - osmanlıhamamı.com'a girdiğinizde → Adres çubuğunda `osmanlıhamamı.com` kalır
 
 **Redirect YOK, hepsi aynı içeriği kendi adresinden gösterir!**
@@ -168,16 +168,16 @@ Hostinger'da email hosting varsa:
    - "Email" → "Email Hesapları"
 
 3. **Domain Seçin:**
-   - Hangi domain için mail istiyorsanız seçin (örn: bostancihamami.com)
+   - Hangi domain için mail istiyorsanız seçin (örn: crocushamamspa.com)
 
 4. **Yeni Email Oluşturun:**
-   - Email: `randevu@bostancihamami.com`
+   - Email: `randevu@crocushamamspa.com`
    - Şifre: Güçlü bir şifre
    - Storage: 5GB veya daha fazla
    - "Create" tıklayın
 
 5. **Diğer Domainler İçin Tekrarlayın:**
-   - `info@crocusspa.com`
+   - `info@crocushamamspa.com`
    - `randevu@crocushamamspa.com`
    - vb.
 
@@ -193,7 +193,7 @@ IMAP Ayarları:
 - Server: mail.hostingerdomain.com
 - Port: 993
 - SSL: Evet
-- Username: randevu@bostancihamami.com
+- Username: randevu@crocushamamspa.com
 - Password: [şifreniz]
 
 SMTP Ayarları:
@@ -222,7 +222,7 @@ Email yönlendirme (forwarding):
 1. **Cloudflare'e Gidin:** https://www.cloudflare.com/
 2. Domain'inizi ekleyin
 3. Email Routing aktif edin
-4. `randevu@bostancihamami.com` → kişisel gmailinize yönlendirin
+4. `randevu@crocushamamspa.com` → kişisel gmailinize yönlendirin
 
 **Avantaj:** Ücretsiz!
 **Dezavantaj:** Sadece yönlendirme, o adresten mail gönderemezsiniz

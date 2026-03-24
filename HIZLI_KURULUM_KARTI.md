@@ -41,11 +41,11 @@ gtag('config', 'YOUR_ADS_ID');
 → `YOUR_ADS_ID` yerine: `AW-123456789`
 
 ## ✅ Test
-- Ana sayfa: https://bostancihamami.com
-- Hizmetler: https://bostancihamami.com/hizmetler
-- Galeri: https://bostancihamami.com/galeri
-- İletişim: https://bostancihamami.com/iletisim
-- Google Ads URL: https://bostancihamami.com/MaltepeMasajSalonu
+- Ana sayfa: https://crocushamamspa.com
+- Hizmetler: https://crocushamamspa.com/hizmetler
+- Galeri: https://crocushamamspa.com/galeri
+- İletişim: https://crocushamamspa.com/iletisim
+- Google Ads URL: https://crocushamamspa.com/MaltepeMasajSalonu
 
 ## 📊 Google Services
 
@@ -92,7 +92,7 @@ https://search.google.com/search-console → Add Property → HTML tag ile doğr
 - +90 530 095 73 03
 - +90 545 499 79 15
 
-**Email:** randevu@crocusspa.com
+**Email:** randevu@crocushamamspa.com
 
 **Adres:** Bostancı Mah. Bağdat Cad. Ata Apt. No:524/B 34744 Kadıköy/İstanbul
 

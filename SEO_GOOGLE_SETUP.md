@@ -13,7 +13,7 @@
    - Para Birimi: Türk Lirası (TRY)
 6. "Veri Akışı Oluştur" sekmesinde:
    - Platform: Web
-   - Website URL: https://crocusspa.com
+   - Website URL: https://crocushamamspa.com
    - Akış Adı: Crocus Website
 
 ### Adım 2: Tracking ID'yi Almak
@@ -22,16 +22,22 @@
 - Bu ID'yi not edin
 
 ### Adım 3: Website'e Tracking ID Ekleme
+Website'inizde Google Analytics ve Google Ads tek bir `gtag.js` kod bloğunda birleştirilmiştir.
+
 1. `/app/frontend/public/index.html` dosyasını açın
-2. Aşağıdaki satırı bulun:
+2. Aşağıdaki bölümü bulun:
    ```html
    <script async src="https://www.googletagmanager.com/gtag/js?id=YOUR_GA_ID"></script>
+   <script>
+     window.dataLayer = window.dataLayer || [];
+     function gtag(){dataLayer.push(arguments);}
+     gtag('js', new Date());
+     gtag('config', 'YOUR_GA_ID');
+     gtag('config', 'YOUR_ADS_ID');
+   </script>
    ```
-3. `YOUR_GA_ID` yerine kendi Tracking ID'nizi yazın
-4. Aynı şekilde aşağıdaki satırda da değiştirin:
-   ```javascript
-   gtag('config', 'YOUR_GA_ID');
-   ```
+3. `YOUR_GA_ID` yerine (2 yerde) kendi Google Analytics Tracking ID'nizi yazın (format: `G-XXXXXXXXXX`)
+4. `YOUR_ADS_ID` yerine kendi Google Ads Conversion ID'nizi yazın (format: `AW-XXXXXXXXX`)
 
 **Örnek:**
 ```html
@@ -41,8 +47,11 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-ABC123XYZ');
+  gtag('config', 'AW-987654321');
 </script>
 ```
+
+> **Not:** gtag.js sadece bir kez yüklenir, hem Analytics hem Ads aynı blokta yapılandırılır.
 
 ---
 
@@ -62,27 +71,15 @@
 6. Dönüşüm ID'sini not edin (format: `AW-XXXXXXXXX`)
 
 ### Adım 3: Website'e Ads Tracking Ekleme
+Google Ads tracking kodu, Google Analytics ile aynı `gtag.js` bloğunda birleştirilmiştir.
+
 1. `/app/frontend/public/index.html` dosyasını açın
-2. Aşağıdaki satırı bulun:
-   ```html
-   <script async src="https://www.googletagmanager.com/gtag/js?id=YOUR_ADS_ID"></script>
-   ```
-3. `YOUR_ADS_ID` yerine kendi Conversion ID'nizi yazın
-4. Aynı şekilde aşağıdaki satırda da değiştirin:
+2. Yukarıdaki Analytics kurulumunda eklediğiniz `gtag` bloğunda `YOUR_ADS_ID` yerine kendi Conversion ID'nizi yazın:
    ```javascript
    gtag('config', 'YOUR_ADS_ID');
    ```
 
-**Örnek:**
-```html
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-123456789"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'AW-123456789');
-</script>
-```
+> **Not:** Ayrı bir script bloğu eklemenize gerek yok. Analytics ve Ads aynı blokta çalışır.
 
 ---
 
@@ -92,7 +89,7 @@
 1. [Google Search Console](https://search.google.com/search-console/) adresine gidin
 2. "Mülk Ekle" butonuna tıklayın
 3. "URL Öneki" seçeneğini seçin
-4. Website URL'nizi girin: `https://crocusspa.com`
+4. Website URL'nizi girin: `https://crocushamamspa.com`
 
 ### Adım 2: Site Doğrulama
 **HTML Dosyası Yöntemi:**

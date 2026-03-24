@@ -144,7 +144,7 @@ Eğer domain'iniz henüz bağlı değilse:
 
 Website yüklendikten sonra test edin:
 
-1. **Domain'inizi tarayıcıda açın** (örn: https://crocusspa.com)
+1. **Domain'inizi tarayıcıda açın** (örn: https://crocushamamspa.com)
 2. **Tüm sayfaları kontrol edin:**
    - Ana Sayfa
    - Hizmetler
@@ -194,12 +194,12 @@ Website yüklendikten sonra test edin:
 
 1. https://search.google.com/search-console/ adresine gidin
 2. "Add Property" butonuna tıklayın
-3. Domain'inizi girin: `https://crocusspa.com`
+3. Domain'inizi girin: `https://crocushamamspa.com`
 4. HTML tag yöntemiyle doğrulayın:
    - Google'ın verdiği meta tag'i kopyalayın
    - `index.html` dosyasını düzenleyin
    - `<head>` bölümüne meta tag'i ekleyin
-5. Sitemap gönderin: `https://crocusspa.com/sitemap.xml`
+5. Sitemap gönderin: `https://crocushamamspa.com/sitemap.xml`
 
 ---
 
@@ -211,6 +211,6 @@ Artık website'niz canlı! Herhangi bir sorun yaşarsanız:
 2. Dosya yollarını kontrol edin
 3. Tarayıcı konsolunu kontrol edin (F12 tuşu)
 
-**Website URL'niz:** https://crocusspa.com
+**Website URL'niz:** https://crocushamamspa.com
 
 Başarılar! 🚀
