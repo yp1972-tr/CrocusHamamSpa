@@ -41,6 +41,23 @@
       gtag('js', new Date());
       gtag('config', 'AW-17488676213');
     </script>
+    <!-- Event snippet for Tıkla ve ara conversion -->
+    <script>
+      function gtag_report_conversion(url) {
+        var callback = function () {
+          if (typeof(url) != 'undefined') {
+            window.location = url;
+          }
+        };
+        gtag('event', 'conversion', {
+          'send_to': 'AW-17488676213/VYVmCOng8JEcEPWKoJNB',
+          'value': 1.0,
+          'currency': 'TRY',
+          'event_callback': callback
+        });
+        return false;
+      }
+    </script>
     
     <!-- Structured Data for SEO -->
     <script type="application/ld+json">

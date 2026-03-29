@@ -37,7 +37,7 @@ const ContactButtons = () => {
                 key={index}
                 href={`tel:${formatPhoneForLink(phone)}`}
                 className="flex items-center space-x-3 px-4 py-3 hover:bg-[var(--dark-secondary)] transition-colors duration-200 border-b border-gray-700 last:border-b-0"
-                onClick={() => setIsPhoneOpen(false)}
+                onClick={() => { window.gtag_report_conversion && window.gtag_report_conversion(`tel:${formatPhoneForLink(phone)}`); setIsPhoneOpen(false); }}
               >
                 <Phone size={16} className="text-[var(--gold)]" />
                 <span className="text-sm text-gray-200 font-medium">{phone}</span>

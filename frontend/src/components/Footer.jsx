@@ -65,6 +65,7 @@ const Footer = () => {
                       <a
                         href={`tel:${phone.replace(/\s/g, '')}`}
                         className="text-gray-400 hover:text-[var(--gold)] transition-colors duration-300 text-sm"
+                        onClick={() => window.gtag_report_conversion && window.gtag_report_conversion(`tel:${phone.replace(/\s/g, '')}`)}
                       >
                         {phone}
                       </a>
