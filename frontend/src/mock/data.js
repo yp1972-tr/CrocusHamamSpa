@@ -39,15 +39,25 @@ export const packages = [
   },
   {
     id: 3,
-    name: "ELİT PAKET",
+    name: "TAŞ MASAJI",
     price: "",
     features: [
       "Hamam - Sauna - Buhar Banyosu",
-      "Kese & Köpük Masajı",
-      "40 Dakika Klasik İsveç Masajı"
+      "Sıcak Volkanik Taş Masajı"
     ],
-    description: "Hamam ritüeli ve klasik isveç masajının birleşimi. Hem cilt yenilemesi hem de derin kas gevşemesi sağlar.",
+    description: "Isıtılmış volkanik taşların vücudun enerji noktalarına yerleştirilmesiyle uygulanan derin bir rahatlama terapisi. Taşların yaydığı sıcaklık kasları derinlemesine gevşetir, kan dolaşımını hızlandırır ve kronik ağrı ile gerginliği azaltır.",
     popular: true
+  },
+  {
+    id: 6,
+    name: "AROMATERAPİ MASAJI",
+    price: "",
+    features: [
+      "Hamam - Sauna - Buhar Banyosu",
+      "Doğal Esansiyel Yağlarla Aromaterapi Masajı"
+    ],
+    description: "Lavanta, okaliptüs ve portakal gibi saf esansiyel yağlarla yapılan yumuşak dokunuşlu bir masaj. Hoş kokuların etkisiyle zihni sakinleştirir, stresi azaltır, uyku kalitesini artırır ve cildinizi besler.",
+    popular: false
   },
   {
     id: 4,
