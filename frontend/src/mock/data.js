@@ -43,7 +43,7 @@ export const packages = [
     price: "",
     features: [
       "Hamam - Sauna - Buhar Banyosu",
-      "Sıcak Volkanik Taş Masajı"
+      "50 Dakika Sıcak Volkanik Taş Masajı"
     ],
     description: "Isıtılmış volkanik taşların vücudun enerji noktalarına yerleştirilmesiyle uygulanan derin bir rahatlama terapisi. Taşların yaydığı sıcaklık kasları derinlemesine gevşetir, kan dolaşımını hızlandırır ve kronik ağrı ile gerginliği azaltır.",
     popular: true
@@ -54,10 +54,10 @@ export const packages = [
     price: "",
     features: [
       "Hamam - Sauna - Buhar Banyosu",
-      "Doğal Esansiyel Yağlarla Aromaterapi Masajı"
+      "50 Dakika Esansiyel Yağlarla Aromaterapi Masajı"
     ],
     description: "Lavanta, okaliptüs ve portakal gibi saf esansiyel yağlarla yapılan yumuşak dokunuşlu bir masaj. Hoş kokuların etkisiyle zihni sakinleştirir, stresi azaltır, uyku kalitesini artırır ve cildinizi besler.",
-    popular: false
+    popular: true
   },
   {
     id: 4,
@@ -69,7 +69,7 @@ export const packages = [
       "50 Dakika Profesyonel Masaj"
     ],
     description: "Farklı masaj tekniklerinin birleşimi ile tam bir rahatlama deneyimi. Uzun süreli profesyonel masaj ile derin huzur.",
-    popular: false
+    popular: true
   },
   {
     id: 5,
