@@ -44,3 +44,7 @@ Crocus Hamam Spa isletmesi icin profesyonel, SEO-optimize, Turkce bir web sitesi
 - ELİT PAKET kaldırıldı; TAŞ MASAJI ve AROMATERAPİ MASAJI eklendi (50 dk).
 - "Popüler" rozeti: Taş Masajı, Aromaterapi Masajı, Mix Paket.
 - Kaynak: frontend/src/mock/data.js (packages)
+
+## 2026-12 Hizmetler güncellemesi
+- "Profesyonel Masaj" kaldırıldı; "Taş Masajı" ve "Aromaterapi Masajı" eklendi (services, mock/data.js).
+- Videolar: frontend/public/videos/tas-masaji.mp4, aroma-masaji.mp4 (YZ görsellerinden ffmpeg ile 16 sn, sessiz). Hostinger yayınında public/videos klasörü de yüklenmeli.

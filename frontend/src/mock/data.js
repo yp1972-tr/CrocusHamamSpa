@@ -141,15 +141,28 @@ export const services = [
   },
   {
     id: 3,
-    title: "Profesyonel Masaj",
-    description: "Farklı masaj tekniklerinin birleşimi ile size özel hazırlanan profesyonel masaj. Derin doku masajı, aromaterapi ve refleksoloji unsurları bir araya getirilerek optimal sonuç elde edilir.",
-    videoUrl: "https://customer-assets.emergentagent.com/job_relax-retreat-1/artifacts/nwnrwpw8_crocus-hamami-masaj-spa-bostanci-kadikoy-erenkoy-umraniye-maltepe-atasehir-uskudar-kartal-pendik-goztepe-suadiye-kese-kopuk-masaji-isvec-medikal-sultan-dortel_Hi_3.mp4",
+    title: "Taş Masajı",
+    description: "Isıtılmış volkanik bazalt taşlarının vücudun enerji noktalarına yerleştirilmesi ve masaj hareketleriyle birlikte kullanılmasıyla uygulanan derin bir rahatlama terapisi. Taşların yaydığı sıcaklık kasların en derin katmanlarına ulaşır, gerginliği çözer ve bedeninize uzun süreli bir hafiflik hissi kazandırır.",
+    videoUrl: "/videos/tas-masaji.mp4",
     benefits: [
-      "Derin kas rahatlması",
-      "Kronik ağrıların azaltılması",
-      "Enerji seviyesinin artırılması",
-      "Vücut farkındalığının geliştirilmesi",
-      "Fiziksel ve zihinsel dengenin sağlanması"
+      "Kasların derinlemesine gevşemesi",
+      "Kronik ağrı ve tutulmaların azaltılması",
+      "Kan dolaşımının hızlanması",
+      "Stres ve yorgunluğun giderilmesi",
+      "Daha kaliteli ve derin uyku"
+    ]
+  },
+  {
+    id: 6,
+    title: "Aromaterapi Masajı",
+    description: "Lavanta, okaliptüs ve portakal gibi saf esansiyel yağlarla uygulanan yumuşak dokunuşlu bir masaj. Bitkilerin doğal kokuları zihninizi sakinleştirirken, yağların besleyici etkisi cildinizi yumuşatır; beden ve ruh aynı anda dinlenir.",
+    videoUrl: "/videos/aroma-masaji.mp4",
+    benefits: [
+      "Zihinsel rahatlama ve stresin azalması",
+      "Uyku kalitesinin artması",
+      "Cildin beslenmesi ve nemlenmesi",
+      "Baş ağrısı ve gerginliğin hafiflemesi",
+      "Ruh halinin dengelenmesi ve enerji tazelenmesi"
     ]
   },
   {
