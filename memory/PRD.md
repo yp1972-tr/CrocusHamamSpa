@@ -48,3 +48,6 @@ Crocus Hamam Spa isletmesi icin profesyonel, SEO-optimize, Turkce bir web sitesi
 ## 2026-12 Hizmetler güncellemesi
 - "Profesyonel Masaj" kaldırıldı; "Taş Masajı" ve "Aromaterapi Masajı" eklendi (services, mock/data.js).
 - Videolar: frontend/public/videos/tas-masaji.mp4, aroma-masaji.mp4 (YZ görsellerinden ffmpeg ile 16 sn, sessiz). Hostinger yayınında public/videos klasörü de yüklenmeli.
+
+## 2026-12 Paket süreleri
+- Paket maddelerinden dakika bilgileri kaldırıldı; her pakete "Hizmetlerimiz yaklaşık 2 saat sürmektedir" maddesi eklendi.

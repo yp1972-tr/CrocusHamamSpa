@@ -21,7 +21,8 @@ export const packages = [
     price: "",
     features: [
       "Hamam - Sauna - Buhar Odası",
-      "20 Dakika Kese & Köpük Masajı"
+      "Kese & Köpük Masajı",
+      "Hizmetlerimiz yaklaşık 2 saat sürmektedir"
     ],
     description: "Geleneksel Türk hamamı deneyimi. Kese ve köpük masajı ile vücudunuzdaki ölü derileri temizleyerek cildinizin yenilenmesini sağlar.",
     popular: false
@@ -32,7 +33,8 @@ export const packages = [
     price: "",
     features: [
       "Hamam - Sauna - Buhar Banyosu",
-      "40 Dakika Klasik İsveç Masajı"
+      "Klasik İsveç Masajı",
+      "Hizmetlerimiz yaklaşık 2 saat sürmektedir"
     ],
     description: "İsveç masajı tekniği ile kaslarınızın gevşemesini ve kan dolaşımınızın düzenlenmesini sağlar. Stres ve gerginliği azaltır.",
     popular: false
@@ -43,7 +45,8 @@ export const packages = [
     price: "",
     features: [
       "Hamam - Sauna - Buhar Banyosu",
-      "50 Dakika Sıcak Volkanik Taş Masajı"
+      "Sıcak Volkanik Taş Masajı",
+      "Hizmetlerimiz yaklaşık 2 saat sürmektedir"
     ],
     description: "Isıtılmış volkanik taşların vücudun enerji noktalarına yerleştirilmesiyle uygulanan derin bir rahatlama terapisi. Taşların yaydığı sıcaklık kasları derinlemesine gevşetir, kan dolaşımını hızlandırır ve kronik ağrı ile gerginliği azaltır.",
     popular: true
@@ -54,7 +57,8 @@ export const packages = [
     price: "",
     features: [
       "Hamam - Sauna - Buhar Banyosu",
-      "50 Dakika Esansiyel Yağlarla Aromaterapi Masajı"
+      "Esansiyel Yağlarla Aromaterapi Masajı",
+      "Hizmetlerimiz yaklaşık 2 saat sürmektedir"
     ],
     description: "Lavanta, okaliptüs ve portakal gibi saf esansiyel yağlarla yapılan yumuşak dokunuşlu bir masaj. Hoş kokuların etkisiyle zihni sakinleştirir, stresi azaltır, uyku kalitesini artırır ve cildinizi besler.",
     popular: true
@@ -66,7 +70,8 @@ export const packages = [
     features: [
       "Hamam - Sauna - Buhar Banyosu",
       "Kese & Köpük Masajı",
-      "50 Dakika Profesyonel Masaj"
+      "Profesyonel Masaj",
+      "Hizmetlerimiz yaklaşık 2 saat sürmektedir"
     ],
     description: "Farklı masaj tekniklerinin birleşimi ile tam bir rahatlama deneyimi. Uzun süreli profesyonel masaj ile derin huzur.",
     popular: true
@@ -78,7 +83,8 @@ export const packages = [
     features: [
       "Hamam - Sauna - Buhar Banyosu",
       "Kese & Köpük Masajı",
-      "50 Dakika 4 El Profesyonel Masaj"
+      "4 El Profesyonel Masaj",
+      "Hizmetlerimiz yaklaşık 2 saat sürmektedir"
     ],
     description: "En lüks hizmetimiz. İki masöz tarafından senkronize uygulanan 4 el masajı ile eşsiz bir rahatlama deneyimi yaşayın.",
     popular: false
